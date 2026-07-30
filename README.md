@@ -1,15 +1,3 @@
-# LIAO — Demo de Git & GitHub 🐙
-
-Repositório de atividade prática. O objetivo **não é** escrever Python difícil:
-é treinar o fluxo real de trabalho com Git — issue → branch → commit → Pull
-Request → CI → merge.
-
-Todos os grupos trabalham no **mesmo arquivo** (`utilitarios.py`), então
-conflitos vão acontecer. Isso é proposital: resolver conflito faz parte da
-atividade.
-
----
-
 ## O que cada grupo tem que entregar
 
 1. Uma função implementada em `utilitarios.py` (a da sua issue).
@@ -53,7 +41,7 @@ ruff check .
 ### 2. Pegue sua issue
 
 Abra a aba **Issues** do repositório e encontre a issue do seu grupo.
-Leia com atenção: **a assinatura da função é obrigatória** (nome, parâmetros
+Leia com atenção: **o nome da função é obrigatória** (nome, parâmetros
 e tipo de retorno). Se o nome estiver diferente, o teste e a CI quebram.
 
 ### 3. Crie a branch **a partir da issue**

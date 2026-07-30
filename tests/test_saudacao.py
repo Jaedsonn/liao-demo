@@ -1,27 +1,23 @@
-"""Teste de referência — Grupo 00 (exemplo).
-
-Copie este arquivo como modelo para o teste do seu grupo.
-Nome do arquivo: tests/test_<nome_da_funcao>.py
-"""
-
 import pytest
 
-from utilitarios import saudacao
+import utilitarios
+
+pytestmark = pytest.mark.funcao("saudacao")
 
 
-def test_saudacao_simples():
-    assert saudacao("Ana") == "Olá, Ana!"
+def test_caso_normal():
+    assert utilitarios.saudacao("Ana") == "Olá, Ana!"
 
 
-def test_saudacao_remove_espacos():
-    assert saudacao("  Jaedson  ") == "Olá, Jaedson!"
+def test_remove_espacos_das_pontas():
+    assert utilitarios.saudacao("  Jaedson  ") == "Olá, Jaedson!"
 
 
-def test_saudacao_vazia_levanta_erro():
+def test_nome_vazio_levanta_value_error():
     with pytest.raises(ValueError):
-        saudacao("   ")
+        utilitarios.saudacao("   ")
 
 
-def test_saudacao_tipo_errado_levanta_erro():
+def test_tipo_errado_levanta_type_error():
     with pytest.raises(TypeError):
-        saudacao(42)
+        utilitarios.saudacao(42)

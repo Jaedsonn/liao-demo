@@ -24,5 +24,3 @@ pytest tests/test_nome_da_funcao.py
 ```
 
 ## Observações
-
-<!-- dificuldades, decisões de implementação, dúvidas -->
