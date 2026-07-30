@@ -118,40 +118,6 @@ Depois, **acompanhe a aba Checks**. PR com CI vermelha não é revisado.
 
 ---
 
-## Quando der conflito
-
-Vai dar. Como vários grupos editam `utilitarios.py` e `ci.yml`, quem abre o PR
-depois precisa atualizar a branch:
-
-```bash
-git checkout main
-git pull origin main
-git checkout feat/12-contar-palavras
-git merge main
-```
-
-O Git vai marcar os trechos conflitantes assim:
-
-```
-<<<<<<< HEAD
-    sua versão
-=======
-    versão que já está na main
->>>>>>> main
-```
-
-Aqui quase sempre a resolução é **manter as duas coisas**: a função do outro
-grupo *e* a sua. Apague só as linhas de marcação (`<<<<<<<`, `=======`,
-`>>>>>>>`), rode `pytest` de novo e:
-
-```bash
-git add utilitarios.py
-git commit
-git push
-```
-
----
-
 ## Estrutura do repositório
 
 ```
