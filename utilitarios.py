@@ -49,6 +49,6 @@ def media(numeros: list[float]) -> float:
     if not numeros:
         raise ValueError("Lista vazia")
     for num in numeros:
-        if not isinstance(num, (int, float)) or isinstance(num, bool):
+        if not isinstance(num, int | float) or isinstance(num, bool):
             raise TypeError("A lista deve conter apenas números")
     return float(sum(numeros) / len(numeros))

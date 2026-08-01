@@ -1,5 +1,6 @@
-import utilitarios
 import pytest
+
+import utilitarios
 
 
 def pytest_addoption(parser):
