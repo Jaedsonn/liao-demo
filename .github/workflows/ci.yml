@@ -7,8 +7,21 @@ on:
     branches: [main]
 
 jobs:
-  liaoooooooooooooo:
-    name: liaomiau
+  testes:
+    name: Testes
     runs-on: ubuntu-latest
     steps:
-      - run: echo "Será que Tarcisio bebe mais alcool do que Lucca bebe café?"
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - run: pip install -r requirements.txt
+
+      - run: ruff check .
+
+      - run: pytest
+
+      - name: "Grupo 04 — contar_vogais"
+        run: pytest tests/test_contar_vogais.py

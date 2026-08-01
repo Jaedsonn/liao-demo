@@ -24,3 +24,28 @@ def saudacao(nome: str) -> str:
     if not nome.strip():
         raise ValueError("nome não pode ser vazio")
     return f"Olá, {nome.strip()}!"
+
+def contar_vogais(texto: str) -> int:
+    """Conta quantas vogais existem em um texto.
+
+    Considera vogais maiúsculas, minúsculas e acentuadas.
+
+    Args:
+        texto: texto a ser analisado.
+
+    Returns:
+        A quantidade de vogais encontradas em `texto`.
+
+    Raises:
+        TypeError: se `texto` não for uma string.
+
+    Examples:
+        >>> contar_vogais("programação")
+        5
+        >>> contar_vogais("xyz")
+        0
+    """
+    if not isinstance(texto, str):
+        raise TypeError("texto deve ser uma string")
+    vogais = set("aeiouáéíóúàâãêôõüAEIOUÁÉÍÓÚÀÂÃÊÔÕÜ")
+    return sum(1 for letra in texto if letra in vogais)
