@@ -12,3 +12,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: echo "Será que Tarcisio bebe mais alcool do que Lucca bebe café?"
+      - name: "Grupo 07 — media"
+        run: pytest tests/test_media.py
