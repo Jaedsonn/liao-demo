@@ -7,8 +7,25 @@ on:
     branches: [main]
 
 jobs:
-  liaoooooooooooooo:
-    name: liaomiau
+  testes:
+    name: testes
     runs-on: ubuntu-latest
     steps:
-      - run: echo "Será que Tarcisio bebe mais alcool do que Lucca bebe café?"
+      - name: Checkout do código
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Instalar dependências
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Ruff
+        run: ruff check .
+
+      - name: "Grupo 07 — media"
+        run: pytest tests/test_media.py
